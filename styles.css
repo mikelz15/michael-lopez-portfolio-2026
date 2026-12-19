@@ -1182,7 +1182,16 @@ h3 {
   display: none;
 }
 
-.quote-stage .quote-card.is-on {
+.quote-stage .quote-card:first-child {
+  display: block;
+}
+
+.quote-stage.is-ready .quote-card,
+.quote-stage.is-ready .quote-card:first-child {
+  display: none;
+}
+
+.quote-stage.is-ready .quote-card.is-on {
   display: block;
   animation: quote-in 0.45s ease;
 }

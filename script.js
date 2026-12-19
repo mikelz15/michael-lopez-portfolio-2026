@@ -102,6 +102,7 @@ if (stage) {
   stage.addEventListener("focusin", () => window.clearInterval(timer));
   stage.addEventListener("focusout", arm);
 
+  stage.classList.add("is-ready");
   show(0);
   arm();
 }
