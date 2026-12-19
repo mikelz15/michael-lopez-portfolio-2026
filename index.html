@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Michael Lopez · Enterprise Total Rewards Architect</title>
-  <meta name="description" content="Michael Lopez — Enterprise Total Rewards Architect and Comp Engineer. Director-scope pay systems, $1B+ M&A architecture, and Total Rewards Accelerator." />
+  <meta name="description" content="Michael Lopez — Enterprise Total Rewards Architect and Comp Engineer. A $1B+ pay integration, 8,000 employees on a market structure, a merit cycle cut from 40 hours to 8, and Total Rewards Accelerator live." />
   <meta name="author" content="Michael Lopez" />
   <meta property="og:title" content="Michael Lopez · Portfolio 2026" />
-  <meta property="og:description" content="Director-scope Total Rewards: enterprise scale, M&A architecture, executive advisory. TRA is live." />
+  <meta property="og:description" content="A $1B+ pay integration, 8,000 employees on a market structure, a merit cycle cut from 40 hours to 8. TRA is live." />
   <meta property="og:image" content="https://michael-lopez-portfolio-2026.vercel.app/assets/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -39,6 +39,11 @@
   padding: 1rem 1.15rem;
 }
 
+.map-3 .map-head,
+.map-3 .map-row {
+  grid-template-columns: minmax(0, 0.2fr) minmax(0, 0.4fr) minmax(0, 0.4fr);
+}
+
 .map-head {
   font-size: 0.72rem;
   font-weight: 700;
@@ -61,14 +66,16 @@
 
 @media (max-width: 720px) {
   .map-head,
-  .map-row {
+  .map-row,
+  .map-3 .map-head,
+  .map-3 .map-row {
     grid-template-columns: 1fr;
   }
   .map-head span:last-child {
     display: none;
   }
-  .director-pillars {
-    grid-template-columns: 1fr;
+  .map-3 .map-head span:last-child {
+    display: inline;
   }
 }
 
@@ -101,10 +108,8 @@
           <h1>Enterprise Total Rewards Architect &amp; <em>Comp Engineer</em></h1>
           <p class="hero-tagline">Making compensation easy for all</p>
           <p class="lede">
-            Director-scope Total Rewards architect and Computer Scientist. Committees hire Directors
-            for three things — enterprise scale, M&A and job-architecture ownership, and executive
-            advisory with systems governance. That is the work: $1B+ global pay harmonization,
-            8,000-employee market structures, 80% faster merit cycles, and Total Rewards Accelerator.
+            Compensation work with a result on it. A $1B+ pay integration, 8,000 employees on a
+            market structure, a merit cycle cut from 40 hours to 8, and Total Rewards Accelerator live.
           </p>
           <div class="hero-actions">
             <a class="btn primary" href="#tra">See the product</a>
@@ -162,159 +167,130 @@
     </section>
 
 
-    <!-- Director readiness -->
-    <section class="section alt" id="director">
-      <div class="wrap">
-        <p class="eyebrow">Director of Compensation / Total Rewards</p>
-        <h2>Executive narrative: director readiness</h2>
-        <p class="section-intro">
-          The titles on paper were Partner, Strategist, Principal, Advisor. The work was
-          organization-wide pay structures, enterprise data middleware, and labor analytics
-          delivered to senior leadership. Use this map when a recruiter or VP asks why the
-          next seat is Director.
-        </p>
-        <div class="cards director-pillars">
-          <article class="card">
-            <span class="tag">01 · Scope</span>
-            <h3>Enterprise Scope & Scale</h3>
-            <p>8,000 lives priced. 2,500 employees across 7 countries on a $1B+ integration. 250+ consulting engagements.</p>
-          </article>
-          <article class="card">
-            <span class="tag">02 · Architecture</span>
-            <h3>M&A & Job Architecture</h3>
-            <p>1,658 → 796 job codes. 25-grade global GGS with 60% range spreads. 700+ health-system roles with Mercer.</p>
-          </article>
-          <article class="card">
-            <span class="tag">03 · Governance</span>
-            <h3>Advisory & Systems</h3>
-            <p>C-suite labor / turnover / merit dashboards. Python/SQL middleware. 80% cycle cut. EPA predictive models.</p>
-          </article>
-        </div>
-
-        <details class="fold">
-          <summary>Director map and how to pitch it</summary>
-        <h3 class="subhead">Competency mapping</h3>
-        <div class="map">
-          <div class="map-head">
-            <span>Traditional Director expectation</span>
-            <span>Historical execution</span>
-          </div>
-          <div class="map-row">
-            <strong>Global & enterprise scope</strong>
-            <p>Harmonized pay structures across 7 countries and 2,500 employees after a $1B+ merger (Lydall × Unifrax).</p>
-          </div>
-          <div class="map-row">
-            <strong>Enterprise job architecture</strong>
-            <p>Restructured 1,658 legacy job titles into 796 standardized codes and a 25-grade global structure with 60% range spreads.</p>
-          </div>
-          <div class="map-row">
-            <strong>Large-scale governance (8,000+ lives)</strong>
-            <p>Salary updates, market pricing, and clinical ladders across 8,000 employees and 700+ roles at Denver Health.</p>
-          </div>
-          <div class="map-row">
-            <strong>C-suite & executive advisory</strong>
-            <p>Smartsheet dashboards for labor-cost burn, turnover / flight risk, and merit-pool tracking — built for the C-suite, not cycle admin.</p>
-          </div>
-          <div class="map-row">
-            <strong>Technology & operational innovation</strong>
-            <p>System-agnostic middleware in Python, SQL, and JavaScript automating merit into Lawson / Infor — 80% cycle-time cut (40h → 8h).</p>
-          </div>
-          <div class="map-row">
-            <strong>Regulatory & pay equity strategy</strong>
-            <p>Predictive modeling and geographic cost-of-labor structures for Colorado Equal Pay for Equal Work Act compliance.</p>
-          </div>
-        </div>
-
-        <h3 class="subhead">How to pitch it</h3>
-        <div class="cards">
-          <article class="card">
-            <span class="tag">Angle 01</span>
-            <h3>Principal / Practice Lead</h3>
-            <p>Mikéz L.L. is Managing Principal & Compensation Strategist. In professional services a Principal owns client work end-to-end and advises executives directly — de facto Director authority.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Angle 02</span>
-            <h3>Tech-enabled TR Director</h3>
-            <p>Computer Scientist × Compensation Strategist. Most Directors still live in Excel. Python, SQL, JavaScript, and middleware scale infrastructure at a fraction of operating cost. TRA is that IP, productized.</p>
-          </article>
-          <article class="card">
-            <span class="tag">Angle 03</span>
-            <h3>Functional titles</h3>
-            <p>Lead Compensation Strategist – Global M&A (Unifrax / Lydall). Enterprise Compensation Architect – Health System Operations (Denver Health). Managing Principal (Mikéz L.L.).</p>
-          </article>
-        </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- Experience -->
+    <!-- Work: value map, then the record. -->
     <section class="section alt" id="experience">
       <div class="wrap">
         <p class="eyebrow">Experience</p>
-        <h2>Where I’ve delivered impact</h2>
+        <h2>Work</h2>
+        <div class="map map-3">
+          <div class="map-head">
+            <span>Competency</span>
+            <span>The work</span>
+            <span>The result</span>
+          </div>
+          <div class="map-row">
+            <strong>Analyst</strong>
+            <p>Priced jobs and ran the merit file at Denver Health, from a raw extract to a number a manager could use. Realigned roles at Rush after the system change.</p>
+            <p>8,000+ employees market-adjusted. Merit administration cut from 40 hours to 8. 2,000+ roles realigned so internal equity could be explained.</p>
+          </div>
+          <div class="map-row">
+            <strong>Director</strong>
+            <p>Set the job architecture for the Unifrax / Lydall integration, and built the Denver Health structure the cycle ran on.</p>
+            <p>1,658 titles to 796 codes, 25 grades, 60% range spreads. 2,500 people, 7 countries, on a $1B+ integration. 700+ roles built with Mercer.</p>
+          </div>
+          <div class="map-row">
+            <strong>Strategic advisor</strong>
+            <p>Gave executives the labor, equity, and staffing picture, and wrote Colorado range transparency into the models.</p>
+            <p>About $90K saved in year one. 4 FTEs moved from cycle administration to strategy. Range models used across 250+ engagements.</p>
+          </div>
+        </div>
         <div class="timeline">
           <article class="job">
-            <header>
-              <h3>HR Expert — compensation workflows for AI training</h3>
-              <p class="meta">Mercor Human Data · Remote · November 2026</p>
+            <header class="job-head">
+              <div>
+                <h3>Founder</h3>
+                <p class="company">Total Rewards Accelerator</p>
+              </div>
+              <p class="meta">Denver, Colorado · 2025 – Present</p>
             </header>
             <ul>
-              <li>Wrote the practitioner sequence for HRIS cleanup, merit-cycle planning, pay equity, salary bands, and offer modeling.</li>
-              <li>Dawn is the enterprise SaaS project. Project Savant is the expert-review engagement.</li>
-              <li>Built the recording scripts in Excel, Apple Numbers, and Airtable. The same merit cycle is also written for Workday.</li>
+              <li>Shipped the product: Cleaner, Equity + Merit, Tracker, and Closer, on one placement model.</li>
+              <li>Published the offer. Modules from $129 to $249 a month. Suite $499. Thirty days free, then the monthly price.</li>
+              <li>The placement model turns years of experience and education into a position in range a leader can explain.</li>
             </ul>
           </article>
           <article class="job">
-            <header>
-              <h3>Compensation Advisor — Planning &amp; Performance Cycle, Incentives &amp; Recognition</h3>
-              <p class="meta">Newmont Corporation · Denver, CO · Nov 2025 – Jan 2026</p>
+            <header class="job-head">
+              <div>
+                <h3>HR Expert</h3>
+                <p class="company">Mercor · Human Data</p>
+              </div>
+              <p class="meta">Remote · Nov 2026 – Present</p>
             </header>
             <ul>
-              <li>Advised compensation planning, performance-cycle mechanics, incentive design, and recognition for a global mining operator.</li>
-              <li>Applied Python/SQL workforce analytics so leadership could read labor cost, headcount, and incentive risk during a restructuring window.</li>
+              <li>Wrote five compensation workflows a model can train on: HRIS cleanup, merit cycle, pay equity, salary bands, and offer modeling.</li>
+              <li>Merit cycle is written for Excel, Apple Numbers, Airtable, and Workday.</li>
+              <li>Dawn is the enterprise SaaS project. Project Savant is the review of compensation writing.</li>
             </ul>
           </article>
           <article class="job">
-            <header>
-              <h3>Managing Principal &amp; Compensation Strategist</h3>
-              <p class="meta">Mikéz L.L. HR &amp; Lean Global Solutions · Practice Lead · Lead Compensation Strategist, Global M&amp;A (Unifrax / Lydall) · May 2021 – Present</p>
+            <header class="job-head">
+              <div>
+                <h3>Compensation Advisor</h3>
+                <p class="company">Newmont Corporation</p>
+              </div>
+              <p class="meta">Denver, Colorado · Nov 2025 – Jan 2026</p>
             </header>
             <ul>
-              <li>Led global compensation integration for a $1B+ merger: 220+ roles, 7 countries, unified grade matrix for 2,500 employees.</li>
-              <li>Built automated merit/incentive systems and salary range transparency models across 250+ consulting contracts.</li>
-              <li>Cut merit admin cycle time 80% (40 hours → 8) through process automation and analytics.</li>
+              <li>Set the planning, incentive, and recognition mechanics for a global mining operator in a restructuring window.</li>
+              <li>Put labor cost, headcount, and incentive risk in Python and SQL so leadership could read the cycle without waiting on a deck.</li>
             </ul>
           </article>
           <article class="job">
-            <header>
-              <h3>Compensation Partner</h3>
-              <p class="meta">Rush University Medical Center · Chicago, IL · Sept 2022 – May 2024</p>
+            <header class="job-head">
+              <div>
+                <h3>Managing Principal and Compensation Strategist</h3>
+                <p class="company">Mikéz L.L. HR &amp; Lean Global Solutions</p>
+              </div>
+              <p class="meta">Denver, Colorado · May 2021 – Present</p>
             </header>
             <ul>
-              <li>Compensation SME for large-scale system implementations; realigned 2,000+ roles to improve internal equity.</li>
-              <li>Ran high-volume job evaluation and market studies with budget-conscious leadership proposals.</li>
-              <li>Modernized merit workflows and data handoffs from departments to approvers.</li>
+              <li>Led compensation on a $1B+ integration (Unifrax / Lydall): 2,500 employees, 7 countries, one grade matrix.</li>
+              <li>Took 1,658 legacy titles down to 796 codes on a 25-grade structure with 60% range spreads.</li>
+              <li>Built salary-range transparency models for the Colorado Equal Pay for Equal Work Act, across 250+ consulting engagements.</li>
             </ul>
           </article>
           <article class="job">
-            <header>
-              <h3>Compensation Strategist · Enterprise Compensation Architect</h3>
-              <p class="meta">Denver Health · Health System Operations · June 2015 – April 2021 · promoted Junior Analyst → Analyst → Strategist</p>
+            <header class="job-head">
+              <div>
+                <h3>Compensation Partner</h3>
+                <p class="company">Rush University Medical Center</p>
+              </div>
+              <p class="meta">Chicago, Illinois · Sep 2022 – May 2024</p>
             </header>
             <ul>
-              <li>Directed system-wide job architecture for 700+ roles with Mercer across nursing, physician, and operations.</li>
-              <li>Engineered service-date-tied increase workflows saving ~$90K in year one and reallocating 4 FTEs strategically.</li>
-              <li>Managed market adjustments for 8,000+ employees; 2020 Denver Health Values Award recipient.</li>
+              <li>Realigned 2,000+ roles so internal equity could be explained after a system implementation.</li>
+              <li>Turned job evaluation and market studies into proposals leadership could fund.</li>
+              <li>Moved the merit handoff from department spreadsheets to a path approvers could finish.</li>
             </ul>
           </article>
           <article class="job">
-            <header>
-              <h3>Project &amp; Training Coordinator / Team Lead</h3>
-              <p class="meta">IBM · Boulder, CO · Jan 2012 – Jan 2015</p>
+            <header class="job-head">
+              <div>
+                <h3>Compensation Strategist</h3>
+                <p class="company">Denver Health</p>
+              </div>
+              <p class="meta">Denver, Colorado · Jun 2015 – Apr 2021</p>
             </header>
             <ul>
-              <li>Built global training delivery workflows; automated access management with IT for cleaner onboarding.</li>
-              <li>Led transition projects for clients including Avis, Swivel, and the State of Georgia.</li>
+              <li>Promoted Junior Analyst to Analyst to Strategist.</li>
+              <li>Market-adjusted pay for 8,000+ employees and built job architecture for 700+ roles with Mercer, across nursing, physicians, and operations.</li>
+              <li>Tied increases to service date. About $90K saved in year one. Four FTEs moved from cycle administration to strategy.</li>
+              <li>Cut merit administration from 40 hours to 8 by automating the file into Lawson / Infor.</li>
+              <li>Built the clinical ladder for certified nurse assistants: the structure, the internal promotion, and the pay.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <header class="job-head">
+              <div>
+                <h3>Project and Training Coordinator</h3>
+                <p class="company">IBM</p>
+              </div>
+              <p class="meta">Boulder, Colorado · Jan 2012 – Jan 2015</p>
+            </header>
+            <ul>
+              <li>Built global training-delivery workflows and automated access with IT so onboarding was not a ticket queue.</li>
+              <li>Led transition work for Avis, Swivel, and the State of Georgia.</li>
             </ul>
           </article>
         </div>
@@ -606,21 +582,11 @@
     <!-- Skills -->
     <section class="section alt" id="skills">
       <div class="wrap">
-        <p class="eyebrow">Capabilities</p>
-        <h2>Core competencies</h2>
-        <ul class="chips">
-          <li>Job architecture</li>
-          <li>Market pricing</li>
-          <li>Incentives</li>
-          <li>Pay equity</li>
-          <li>M&amp;A</li>
-          <li>Python · SQL</li>
-          <li>Workday</li>
-          <li>Excel</li>
-          <li>AI training workflows</li>
-          <li>CCP in progress</li>
-        </ul>
-        <p class="chip-note">B.S. Business, University of Phoenix, in progress. Mercer, WTW, PayScale, ERI. Lawson, Oracle, ADP, SuccessFactors.</p>
+        <p class="eyebrow">Systems</p>
+        <h2>What the work ran on</h2>
+        <p><strong>Market and structure.</strong> Mercer, WTW, PayScale, and ERI, on the architecture, the pricing, the incentives, and the integration.</p>
+        <p><strong>The file.</strong> Excel, Python, and SQL. Lawson / Infor at Denver Health. Workday on the merit workflow. Oracle, ADP, and SuccessFactors in the same practice.</p>
+        <p class="chip-note">B.S. Business, University of Phoenix, in progress. CCP in progress.</p>
       </div>
     </section>
 
@@ -630,8 +596,7 @@
         <p class="eyebrow">Contact</p>
         <h2>Let’s design better total rewards</h2>
         <p class="lede light">
-          Open to Director of Compensation / Total Rewards seats, design-partner pilots for TRA,
-          and selective consulting. TRA is live with a 30-day free trial — happy to walk you through a workspace.
+          TRA is live, with a 30-day free trial. The practice is Mikéz L.L. Write for a workspace or for the work above.
         </p>
         <div class="contact-links">
           <a class="btn primary" href="mailto:mikez.lopez15@gmail.com">mikez.lopez15@gmail.com</a>

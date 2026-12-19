@@ -335,10 +335,29 @@ h3 {
   box-shadow: 0 8px 24px rgba(20, 17, 15, 0.04);
 }
 
+.job-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.job-head h3 {
+  margin: 0;
+}
+
+.company {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+}
+
 .meta {
-  margin: 0 0 0.75rem;
+  margin: 0;
   color: var(--subtle);
   font-size: 0.9rem;
+  text-align: right;
+  white-space: nowrap;
 }
 
 .job ul {
@@ -1094,6 +1113,16 @@ h3 {
 
   .hero-stats {
     grid-template-columns: 1fr;
+  }
+
+  .job-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .meta {
+    text-align: left;
+    white-space: normal;
   }
 
   .cards,
